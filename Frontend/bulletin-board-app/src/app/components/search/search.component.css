@@ -1,0 +1,9 @@
+/* Component-specific styles only */
+.input-group-text {
+    background-color: #f8f9fa;
+    border-color: #ced4da;
+}
+
+.btn-outline-secondary {
+    border-radius: 20px;
+}

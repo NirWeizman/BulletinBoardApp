@@ -1,0 +1,80 @@
+[
+    {
+        "Id": 1,
+        "Title": "2019 Honda Civic for Sale",
+        "Description": "Excellent condition Honda Civic with low mileage. Recently serviced, new tires, and well-maintained interior. Perfect for daily commuting or as a first car. Non-smoking owner, garage kept.",
+        "Category": "Automotive",
+        "Price": 18500.00,
+        "ContactEmail": "john.doe@email.com",
+        "ContactPhone": "555-0123",
+        "Location": "New York, NY",
+        "CreatedDate": "2024-01-15T10:30:00Z",
+        "UpdatedDate": "2024-01-15T10:30:00Z",
+        "IsActive": true
+    },
+    {
+        "Id": 2,
+        "Title": "Spacious 2BR Apartment for Rent",
+        "Description": "Beautiful 2-bedroom apartment in downtown area. Modern kitchen, hardwood floors, in-unit washer/dryer, and balcony with city views. Close to public transportation and shopping centers.",
+        "Category": "Real Estate",
+        "Price": 2200.00,
+        "ContactEmail": "landlord@email.com",
+        "ContactPhone": "555-0456",
+        "Location": "Chicago, IL",
+        "CreatedDate": "2024-01-20T14:15:00Z",
+        "UpdatedDate": "2024-01-20T14:15:00Z",
+        "IsActive": true
+    },
+    {
+        "Id": 3,
+        "Title": "iPhone 14 Pro - Like New",
+        "Description": "iPhone 14 Pro in excellent condition, barely used. Comes with original box, charger, and screen protector already applied. Battery health at 100%. Unlocked for all carriers.",
+        "Category": "Electronics",
+        "Price": 899.00,
+        "ContactEmail": "tech.seller@email.com",
+        "ContactPhone": "555-0789",
+        "Location": "Los Angeles, CA",
+        "CreatedDate": "2024-01-25T09:45:00Z",
+        "UpdatedDate": "2024-01-25T09:45:00Z",
+        "IsActive": true
+    },
+    {
+        "Id": 4,
+        "Title": "Professional Web Development Services",
+        "Description": "Experienced full-stack developer offering custom website development, e-commerce solutions, and mobile app development. Specializing in React, Angular, Node.js, and .NET technologies.",
+        "Category": "Services",
+        "Price": 75.00,
+        "ContactEmail": "webdev.pro@email.com",
+        "ContactPhone": "555-0321",
+        "Location": "Austin, TX",
+        "CreatedDate": "2024-02-01T11:20:00Z",
+        "UpdatedDate": "2024-02-01T11:20:00Z",
+        "IsActive": true
+    },
+    {
+        "Id": 5,
+        "Title": "Vintage Gibson Guitar",
+        "Description": "1985 Gibson Les Paul Standard in cherry sunburst finish. Original hardware, plays beautifully with great tone. Comes with hard case and documentation. A collector's piece in excellent condition.",
+        "Category": "Music",
+        "Price": 3200.00,
+        "ContactEmail": "guitar.collector@email.com",
+        "ContactPhone": "555-0654",
+        "Location": "Nashville, TN",
+        "CreatedDate": "2024-02-05T16:30:00Z",
+        "UpdatedDate": "2024-02-05T16:30:00Z",
+        "IsActive": true
+    },
+    {
+        "Id": 6,
+        "Title": "Antique Oak Dining Table",
+        "Description": "Beautiful solid oak dining table from the 1920s. Seats 6-8 people comfortably. Recently restored and refinished. Perfect for family gatherings or formal dining. Matching chairs available separately.",
+        "Category": "Furniture",
+        "Price": 850.00,
+        "ContactEmail": "antique.lover@email.com",
+        "ContactPhone": "555-0987",
+        "Location": "Boston, MA",
+        "CreatedDate": "2024-02-10T13:45:00Z",
+        "UpdatedDate": "2024-02-10T13:45:00Z",
+        "IsActive": true
+    }
+]
